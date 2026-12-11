@@ -1,6 +1,6 @@
 // swift-tools-version: 5.9
-// SmartCapture SDK for iOS. The frameworks download from GBG Developer Packages, which needs your client ID and
-// secret in ~/.netrc. SmartCapture iOS 1.7.0.
+// SmartCapture SDK for iOS 1.8.1. The frameworks download from GBG Developer Packages (packages.gbg.com), which needs
+// your client ID and secret in ~/.netrc.
 import PackageDescription
 
 let package = Package(
@@ -21,33 +21,33 @@ let package = Package(
         .target(name: "SmartCaptureNFCDependencies", dependencies: ["OzoneNFC", .product(name: "OpenSSL", package: "OpenSSL")], path: "Sources/SmartCaptureNFCDependencies"),
         .binaryTarget(
             name: "Document",
-            url: "https://dev.packages.gbg.com/sdk/ios/smartcapture/1.7.0/Document.xcframework.zip",
-            checksum: "f663329501210a38d784a44bd91835a1855045059ec872354f7ae4afcd0af969"
+            url: "https://packages.gbg.com/sdk/ios/smartcapture/1.8.1/Document.xcframework.zip",
+            checksum: "09bdfb2ceda21b6a1df26f7dfe01b087b0475b59736a826688c4e77f0d4832a9"
         ),
         .binaryTarget(
             name: "IDSCamera",
-            url: "https://dev.packages.gbg.com/sdk/ios/smartcapture/1.7.0/IDSCamera.xcframework.zip",
-            checksum: "a7917da6035efc981ef61de1d623f02c566dcf12c6cb438ea6fc14265b0e2625"
+            url: "https://packages.gbg.com/sdk/ios/smartcapture/1.8.1/IDSCamera.xcframework.zip",
+            checksum: "16037990c9cb2c5cd1e2625f9342793510caf8e4e5645ed2cea1a5d31bb849ba"
         ),
         .binaryTarget(
             name: "FaceCamera",
-            url: "https://dev.packages.gbg.com/sdk/ios/smartcapture/1.7.0/FaceCamera.xcframework.zip",
-            checksum: "9879989a1e4cdc70dbb275dd5608da79dc6427363d702ed702a32cf1cdf0f1ee"
+            url: "https://packages.gbg.com/sdk/ios/smartcapture/1.8.1/FaceCamera.xcframework.zip",
+            checksum: "b5325d5905d4b21a1e9279c459deddd3d26a14c0fc304c94e708f381e4b5641a"
         ),
         .binaryTarget(
             name: "IDLiveFaceCamera",
-            url: "https://dev.packages.gbg.com/sdk/ios/smartcapture/1.7.0/IDLiveFaceCamera.xcframework.zip",
-            checksum: "134cd155f90eee0aeaa9a83566328f185fa3c64ca44474f045c84aab37de6fd6"
+            url: "https://packages.gbg.com/sdk/ios/smartcapture/1.8.1/IDLiveFaceCamera.xcframework.zip",
+            checksum: "027c15479e796e07cfa95d445addfc1f148731fd7af890244d6bef755bdd68e6"
         ),
         .binaryTarget(
             name: "IDLiveFaceIAD",
-            url: "https://dev.packages.gbg.com/sdk/ios/smartcapture/1.7.0/IDLiveFaceIAD.xcframework.zip",
-            checksum: "c9b679a0bd16c297df87c6b70d3682e895240a1402c8fecfb51ce4ce67be57c7"
+            url: "https://packages.gbg.com/sdk/ios/smartcapture/1.8.1/IDLiveFaceIAD.xcframework.zip",
+            checksum: "21d07d6953f3c1f09b26fedec5072761503b11dd18b9b8a29183778bab09afc0"
         ),
         .binaryTarget(
             name: "OzoneNFC",
-            url: "https://dev.packages.gbg.com/sdk/ios/smartcapture/1.7.0/OzoneNFC.xcframework.zip",
-            checksum: "ec12f4c86e63d66afb799810e39131a68f6138c99a324788f0bf0a344d08de1f"
+            url: "https://packages.gbg.com/sdk/ios/smartcapture/1.8.1/OzoneNFC.xcframework.zip",
+            checksum: "4c67460ccf9a10e2838addad6c65785b27a575d33350d8d909f766031736805f"
         ),
     ]
 )
